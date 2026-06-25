@@ -1,0 +1,108 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# -------------------------------------
+# Flutter & Dart (general)
+# -------------------------------------
+.dart_tool/
+.buildlog/
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+**/build/
+
+# Platform-specific build output
+android/app/*.apk
+android/app/*.aab
+
+# Logs & temp
+*.log
+*.tmp
+.logs/
+
+# macOS & Windows junk
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE local settings
+.DS_Store
+.vscode/
+.idea/
+*.iml
+build/
+**/build/
+.dart_tool/
+.logs/
+
+# -------------------------------------
+# Android signing & secrets
+# -------------------------------------
+# Any keystore or JKS files
+*.jks
+*.keystore
+CR.jks
+*.jks
+*.keystore
+android/key.properties
+android/release.keystore
+restartdriver.jks
+
+# Local key properties with passwords
+android/key.properties
+android/release.keystore
+
+# Gradle build id cache
+android/build/.last_build_id
+
+# -------------------------------------
+# Firebase & environment (optional)
+# Uncomment these if you decide to keep them out of Git too:
+# android/app/google-services.json
+# ios/Runner/GoogleService-Info.plist
+# lib/firebase_options.dart
